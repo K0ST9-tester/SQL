@@ -1,0 +1,6 @@
+.vscode/settings.json
+SQL_PROJECT_DATA_JOB_ANALYSIS/csv_files/.DS_Store
+SQL_PROJECT_DATA_JOB_ANALYSIS/csv_files/company_dim.csv
+SQL_PROJECT_DATA_JOB_ANALYSIS/csv_files/job_postings_fact.csv
+SQL_PROJECT_DATA_JOB_ANALYSIS/csv_files/skills_dim.csv
+SQL_PROJECT_DATA_JOB_ANALYSIS/csv_files/skills_job_dim.csv
