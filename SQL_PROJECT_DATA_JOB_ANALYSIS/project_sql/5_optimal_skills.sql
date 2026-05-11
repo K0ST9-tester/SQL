@@ -54,7 +54,7 @@ LIMIT 25;
 
 
 
--- rewriting this same query more consisely
+-- rewriting the same query more consisely
 
 SELECT
     skills_dim.skill_id,
