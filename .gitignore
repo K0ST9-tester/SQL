@@ -1,6 +1,24 @@
-.vscode/settings.json
-SQL_PROJECT_DATA_JOB_ANALYSIS/csv_files/.DS_Store
-SQL_PROJECT_DATA_JOB_ANALYSIS/csv_files/company_dim.csv
-SQL_PROJECT_DATA_JOB_ANALYSIS/csv_files/job_postings_fact.csv
-SQL_PROJECT_DATA_JOB_ANALYSIS/csv_files/skills_dim.csv
-SQL_PROJECT_DATA_JOB_ANALYSIS/csv_files/skills_job_dim.csv
+#---------------------------------------------------
+# IDE & System Files
+#---------------------------------------------------
+.vscode/
+**/.DS_Store
+
+#---------------------------------------------------
+# Project Data & Artifacts
+#---------------------------------------------------
+SQL_PROJECT_DATA_JOB_ANALYSIS/csv_files/*.csv
+
+#---------------------------------------------------
+# Database & IDE Metadata (Int_SQL_Project)
+#---------------------------------------------------
+Int_SQL_Project/.dbeaver/
+Int_SQL_Project/.settings/
+Int_SQL_Project/.project
+
+#---------------------------------------------------
+# Project Documentation & Scripts
+#---------------------------------------------------
+Int_SQL_Project/Scripts/
+Int_SQL_Project/Bookmarks/
+Int_SQL_Project/Diagrams/
