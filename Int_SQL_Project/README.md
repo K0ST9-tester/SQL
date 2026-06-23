@@ -69,7 +69,7 @@ Analyze customer behavior based on acquisition year to evaluate long-term revenu
 
 ### 💼 Visualization
 
-![Cohort Analysis](/images/2_cohort_analysis.png)
+![Cohort Analysis](images/2_cohort_analysis.png)
 
 ## 📊 Key Findings
 - Revenue per customer declined in newer cohorts
@@ -98,7 +98,7 @@ Identify churn behavior and evaluate customer retention patterns.
 
 ### 💼 Visualization
 
-![Customer Retention](/images/3_retention_analysis.png)
+![Customer Retention](images/3_retention_analysis.png)
 
 ## 📊 Key Findings
 - Churn rates stabilized near 90% after several years
